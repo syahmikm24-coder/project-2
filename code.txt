@@ -1,0 +1,6 @@
+| Role      | URL               |
+| --------- | ----------------- |
+| Admin     | `/admin`          |
+| Cashier   | `/pos`            |
+| Kitchen   | `/kds`            |
+| PS5 Staff | `/operations/ps5` |

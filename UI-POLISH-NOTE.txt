@@ -1,0 +1,1 @@
+UI polish: Home, Menu, POS and Admin Dashboard updated with local food image artwork, cleaner cards, and responsive layout. No database schema changes in this UI-only patch.
